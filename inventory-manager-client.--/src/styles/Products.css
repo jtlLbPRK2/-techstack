@@ -1,0 +1,30 @@
+.products-page{
+
+    width:95%;
+    max-width:1600px;
+
+    margin:40px auto;
+
+}
+
+.page-title{
+
+    margin:0;
+
+    font-size:34px;
+
+    color:#111827;
+
+}
+
+.page-subtitle{
+
+    margin-top:10px;
+
+    margin-bottom:35px;
+
+    color:#6b7280;
+
+    font-size:17px;
+
+}

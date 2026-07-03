@@ -1,0 +1,421 @@
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f9;
+  color: #1f2937;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+
+    position:sticky;
+    top:0;
+
+    z-index:100;
+
+    background:#111827;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 50px;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.15);
+
+}
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+.navbar{
+
+    display:flex;
+
+    gap:35px;
+
+}
+
+.nav-link{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.2s;
+
+    padding-bottom:4px;
+
+    border-bottom:3px solid transparent;
+
+}
+
+.nav-link:hover{
+
+    color:#22c55e;
+
+}
+
+.active{
+
+    color:#22c55e;
+
+    border-bottom:3px solid #22c55e;
+
+}
+
+/* =========================
+   MAIN
+========================= */
+
+main {
+  width: 95%;
+  max-width: 1500px;
+  margin: 35px auto;
+}
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+.section-title {
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.cards {
+  display: grid;
+
+  /* vier Karten fest nebeneinander */
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 22px;
+  margin-bottom: 45px;
+}
+
+.card {
+
+  background: white;
+
+  border-radius: 14px;
+
+  padding: 24px;
+
+  box-shadow: 0 3px 10px rgba(0,0,0,.08);
+
+  transition: .2s;
+}
+
+.card:hover {
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 8px 20px rgba(0,0,0,.12);
+}
+
+.icon {
+
+  font-size: 32px;
+}
+
+.card h2 {
+
+  color: #16a34a;
+
+  margin: 16px 0 8px;
+
+  font-size: 34px;
+}
+
+.card p {
+
+  margin: 0;
+
+  color: #6b7280;
+
+  font-size: 15px;
+}
+
+/* =========================
+   TABLE SECTION
+========================= */
+
+.table-section {
+
+  background: white;
+
+  border-radius: 14px;
+
+  padding: 24px;
+
+  box-shadow: 0 3px 10px rgba(0,0,0,.08);
+}
+
+/* =========================
+   TOOLBAR
+========================= */
+
+.toolbar {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 18px;
+
+  margin-bottom: 22px;
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-input {
+
+  flex: 1;
+
+  max-width: 420px;
+
+  padding: 12px 18px;
+
+  font-size: 15px;
+
+  border: 2px solid #d1d5db;
+
+  border-radius: 10px;
+
+  transition: .2s;
+
+  background: white;
+  color:green;
+}
+
+.search-input:focus {
+
+  outline: none;
+
+  border-color: #16a34a;
+
+  box-shadow: 0 0 0 4px rgba(22,163,74,.15);
+}
+
+/* =========================
+   CATEGORY
+========================= */
+
+.category-select {
+
+  width: 220px;
+
+  padding: 12px;
+
+  font-size: 15px;
+
+  border-radius: 10px;
+
+  border: 2px solid #d1d5db;
+
+  background: white;
+
+  cursor: pointer;
+
+  transition: .2s;
+  color:grey;
+}
+
+.category-select:focus {
+
+  outline: none;
+
+  border-color: #16a34a;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.add-button {
+
+  background: #16a34a;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 10px;
+
+  padding: 12px 22px;
+
+  font-size: 15px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: .2s;
+}
+
+.add-button:hover {
+
+  background: #15803d;
+
+  transform: translateY(-2px);
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+  overflow: hidden;
+
+  border-radius: 10px;
+}
+
+.table thead {
+
+  background: #111827;
+
+  color: white;
+}
+
+.table th {
+
+  padding: 16px;
+
+  text-align: left;
+
+  font-weight: 600;
+}
+
+.table td {
+
+  padding: 16px;
+
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table tbody tr {
+
+  transition: .15s;
+}
+
+.table tbody tr:hover {
+
+  background: #f9fafb;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1200px) {
+
+  .cards {
+
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 850px) {
+
+  .toolbar {
+
+    flex-direction: column;
+
+    align-items: stretch;
+  }
+
+  .search-input,
+  .category-select,
+  .add-button {
+
+    width: 100%;
+    max-width: none;
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .cards {
+
+    grid-template-columns: 1fr;
+  }
+
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.action-buttons{
+  display:flex;
+  gap:10px;
+}
+
+.edit-button{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:8px 14px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+  transition:.2s;
+}
+
+.edit-button:hover{
+  background:#1d4ed8;
+}
+
+.delete-button{
+  background:#dc2626;
+  color:white;
+  border:none;
+  padding:8px 14px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+  transition:.2s;
+}
+
+.delete-button:hover{
+  background:#b91c1c;
+}
