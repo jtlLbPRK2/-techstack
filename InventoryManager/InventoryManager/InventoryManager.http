@@ -1,0 +1,6 @@
+@InventoryManager_HostAddress = http://localhost:5118
+
+GET {{InventoryManager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
